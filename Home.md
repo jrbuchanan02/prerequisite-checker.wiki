@@ -1,0 +1,2 @@
+# Welcome to the prerequisite-checker wiki!
+prerequisite-checker is quite simple to use. It reads in data from a series of files to automatically check whether an intended college plan meets all its prerequisites. 
